@@ -1,0 +1,11 @@
+# ambiente virtual (o "node_modules" do Python)
+.venv/
+__pycache__/
+
+# datasets baixados pelo torchvision (aula 6 do Módulo 3 em diante)
+data/
+
+# modelos treinados
+*.pt
+*.pth
+model.tar.gz
