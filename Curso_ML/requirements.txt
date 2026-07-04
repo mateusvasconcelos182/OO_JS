@@ -1,0 +1,7 @@
+# Dependências do Curso_ML — instale com: pip install -r requirements.txt
+numpy        # arrays e matemática vetorizada (Módulos 1-3)
+torch        # PyTorch — redes neurais (Módulos 3-4)
+torchvision  # datasets de imagem (MNIST) e transforms
+matplotlib   # gráficos
+boto3        # SDK da AWS em Python (Módulo 5)
+sagemaker    # SDK do SageMaker (Módulo 6 e Projeto Final)
